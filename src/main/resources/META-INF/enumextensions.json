@@ -1,0 +1,13 @@
+{
+  "entries": [
+    {
+      "enum": "net/minecraft/client/model/HumanoidModel$ArmPose",
+      "name": "JUST_DANDY_BLOW",
+      "constructor": "(ZLnet/neoforged/neoforge/client/IArmPoseTransformer;)V",
+      "parameters": {
+        "class": "com/davigj/just_dandy/client/JDEnumExtensions",
+        "field": "JUST_DANDY_BLOW"
+      }
+    }
+  ]
+}

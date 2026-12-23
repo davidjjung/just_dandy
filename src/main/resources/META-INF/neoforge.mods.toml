@@ -16,9 +16,8 @@ config = "just_dandy.mixins.json"
     credits = "Booleven, bageldotjpg, gladosedition"
     displayURL = "https://modrinth.com/project/just-dandy"
     displayName = "Just Dandy"
-    description = '''
-    Adds a little visual fluff to some biomes.
-    '''
+    description = '''Adds a little visual fluff to some biomes.'''
+    enumExtensions="META-INF/enumextensions.json"
 
 [[dependencies.just_dandy]]
     modId = "minecraft"

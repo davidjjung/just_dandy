@@ -6,6 +6,7 @@ import com.davigj.just_dandy.core.other.JDClientCompat;
 import com.davigj.just_dandy.core.other.JDCompat;
 import com.davigj.just_dandy.core.registry.JDBlocks;
 import com.davigj.just_dandy.core.registry.JDFeatures;
+import com.davigj.just_dandy.core.registry.JDItems;
 import com.davigj.just_dandy.core.registry.JDParticleTypes;
 import com.teamabnormals.blueprint.core.util.registry.RegistryHelper;
 import net.minecraft.core.HolderLookup.Provider;
@@ -30,7 +31,7 @@ public class JustDandy {
 
 	public JustDandy(IEventBus bus, ModContainer container) {
 		JDBlocks.BLOCKS.register(bus);
-		JDBlocks.ITEMS.register(bus);
+		JDItems.ITEMS.register(bus);
 		JDParticleTypes.PARTICLE_TYPES.register(bus);
 		JDFeatures.FEATURES.register(bus);
 
